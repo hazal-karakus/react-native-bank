@@ -1,0 +1,4 @@
+defaults.url=https://sentry.io/
+defaults.org=<your-sentry-org>
+defaults.project=<your-sentry-project>
+# Using SENTRY_AUTH_TOKEN environment variable

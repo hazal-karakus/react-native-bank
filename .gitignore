@@ -1,0 +1,31 @@
+# Environment variables — never commit real credentials
+.env
+.env.local
+.env.*.local
+
+# Sentry project config — contains org/project slugs
+frontend/android/sentry.properties
+
+# macOS
+.DS_Store
+
+# Node / Expo
+node_modules/
+.expo/
+dist/
+*.jsbundle
+
+# Android / IntelliJ
+build/
+.idea/
+.gradle/
+local.properties
+*.iml
+*.hprof
+.cxx/
+
+# Go
+backend/tmp/
+
+# Claude preview tool
+.claude/

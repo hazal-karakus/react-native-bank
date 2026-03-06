@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Bank",
+    "slug": "bank-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0A2463"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0A2463"
+      },
+      "package": "com.bank.mobile"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.bank.mobile"
+    },
+    "plugins": [
+      "expo-asset",
+      [
+        "@sentry/react-native/expo",
+        {
+          "organization": "team-se",
+          "project": "hazal-bank"
+        }
+      ]
+    ]
+  }
+}
